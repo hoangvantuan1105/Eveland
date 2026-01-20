@@ -1,0 +1,112 @@
+/* foooter */
+
+.footer_2 {
+  background-color: #161616;
+}
+.footer_2 .box_footer {
+  max-width: 1400px;
+  margin: 0 auto;
+  margin: 60px;
+  padding: 30px;
+}
+.footer_2 .box_footer .box_footer_content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 160px;
+  margin-bottom: 56px;
+}
+.footer_2 .box_footer .box_footer_content .title_h6 h6 {
+  font-size: 14px;
+  color: #ffffff;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.footer_2 .box_footer .box_footer_content .title_h6_2 h6 {
+  font-size: 20px;
+  color: #ffffff;
+  font-weight: 500;
+  margin-bottom: 16px;
+  margin-top: 25px;
+}
+.footer_2 .box_footer .box_footer_content .footer_duongke {
+  border-bottom: 1px solid #ffffff;
+  width: 55px;
+  margin-bottom: 30px;
+}
+.footer_2 .box_footer .box_footer_content .footer_list a {
+  display: block;
+  color: #868686;
+  font-size: 14px;
+  text-decoration: none;
+  line-height: 2.3;
+}
+.footer_2 .box_footer .box_footer_content .footer_list a:hover {
+  color: white;
+}
+.footer_2 .box_footer .box_footer_content .form_search form {
+  background-color: #161616;
+}
+.footer_2 .box_footer .box_footer_content .form_search input {
+  background-color: #161616;
+  border: none;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  width: 230px;
+}
+.footer_2 .box_footer .box_footer_content .form_search button {
+  letter-spacing: 3px;
+  background-color: #161616;
+  border: none;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+}
+.footer_2 .box_footer .box_footer_content .footer_duongke_search {
+  border-bottom: 2px solid #48c8fd;
+  width: 320px;
+  margin: 10px 0;
+}
+.footer_2 .box_footer .box_footer_content .footer_icon {
+  display: flex;
+  gap: 10px;
+}
+.footer_2 .box_footer .box_footer_content .boder_icon {
+  background-color: #222222;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}
+.footer_2 .box_footer .footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #2a2a2a;
+}
+
+.footer_2 .box_footer.footer_bottom p {
+  color: #868686;
+  font-size: 12px;
+  margin: 0;
+  font-weight: 400;
+  margin-top: 20px;
+}
+
+.footer_2 .box_footer .footer_bottom .left a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer_2 .box_footer.footer_bottom .right img {
+  margin-left: 10px;
+  height: 20px;
+  margin-top: 20px;
+}

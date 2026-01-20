@@ -1,0 +1,294 @@
+@font-face {
+  font-family: "MyriadPro";
+  src: url("../myriad-pro-cufonfonts/MYRIADPRO-BOLD.OTF") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+ * { box-sizing: border-box;
+     margin: 0;
+    padding: 0;
+     }
+    body {  font-family: "MyriadPro", sans-serif;
+         color: #222;
+          line-height: 1.6;
+         }
+    .container { max-width: 1880px;
+         margin: 0 auto; 
+         padding: 0;
+         }
+    .product { display: flex;
+         gap: 30px;
+          margin-bottom: 40px;
+         }
+    .product-images { flex: 1;
+     }
+    .product-images img { width: 100%;
+         border-radius: 8px;
+         }
+    .thumbnails { display: flex;
+        flex-direction: column;
+         gap: 10px; 
+         margin-top: 10px;
+         margin-left: 95px;
+         }
+    .thumbnails img {    width: 126px;
+    height: auto;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+
+         
+    .product-info { flex: 1.2;
+     }
+    .product-info h1 { font-size: 22px;
+         margin-bottom: 10px; 
+        }
+    .product-info p {
+        color: #999;
+        width: 600px;
+    }
+    .price { font-size: 24px;
+         color: black;
+          margin-bottom: 10px; }
+    .options { 
+        margin: 10px 0; }
+        .options label {
+             font-weight: bold;
+  display: inline-block;
+  margin-bottom: 5px;
+  border-bottom: 3px solid black;
+  padding-bottom: 3px;
+  font-size: 12px;
+        }
+    .btn {  background-color: black;
+        width: 194px;
+  color: white;
+  padding:  24px;
+  font-weight: bold;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 2px; 
+  cursor: pointer; }
+  .action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+  align-items: center;
+}
+  .qty-input {
+  width: 64px;
+  padding: 19px;
+  text-align: center;
+  border: 2px solid black;
+  font-size: 16px;
+}
+    .tabs { display: flex;
+         justify-content: center; 
+         margin: 40px 0 20px;
+         }
+         .tab {
+  padding: 12px 30px;
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  background-color: #3fc9ff; 
+  color: white;
+}
+
+   
+    .tab-content { display: flex;
+         gap: 200px;
+         margin-left: 200px;
+          margin-bottom: 60px; }
+    .tab-content img { 
+        width: 685px;
+          }
+    .tab-text h2 { 
+        
+    margin-bottom: 10px;
+    font-size: 40px;
+    /* width: 390px; */
+    font-weight: 100; }
+    .tab-text p { 
+        color: #666;
+        width: 550px;
+    }
+    .grid { 
+        display: grid; 
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+         gap: 20px; }
+    .product-card { 
+        text-align: center; }
+    .product-card img { 
+        width: 100%; 
+        border-radius: 8px; }
+    .product-card h4 { 
+        margin: 10px 0 5px; }
+    .first{
+background-color: #1e1e1e;
+    height: 60px;
+    color: #fff;
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+  text-align: center;
+  font-size: 22px;
+  margin-top: 75px;
+    margin-bottom: 75px;
+}
+/* dots  */
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 5px;
+  background-color: #ccc;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.dot.active,
+.dot:hover {
+  background-color: #333;
+}
+
+/* icon sao */
+.review-stars {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  gap: 3px;
+}
+
+.review-stars i {
+  color: #f5a623; 
+}
+
+.review-count {
+  margin-left: 8px;
+  color: gray;
+  font-style: italic;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #888;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #555;
+}
+
+.breadcrumb span {
+  color: #222;
+}
+/* chon mau */
+.color-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: border 0.2s ease;
+}
+
+.color-btn:hover {
+  border: 2px solid black;
+}
+
+
+
+/* header  */
+
+
+/* phần size */
+
+
+.sizes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.size {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  cursor: pointer;
+  color: gray;
+  transition: 0.3s;
+}
+
+.size:hover,
+.size.active {
+  border-color: black;
+  color: black;
+  font-weight: bold;
+}
+ 
+/* banner */
+.banner img {
+    width: 1880px;
+}
+hr{
+    color: #e5e5e5;
+}
+/* colge */
+.wishlist {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.sku strong,
+.categories strong,
+.share strong {
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.light {
+  color: #aaa;
+  font-weight: 400;
+}
+
+.share i {
+  margin-left: 12px;
+  color: #aaa;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.share i:hover {
+  color: #000;
+}
+
+
